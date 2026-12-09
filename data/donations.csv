@@ -1,0 +1,7 @@
+
+donation_id,donor_name,food_type,quantity,location,expiry_hours
+D001,Campus Cafe,Meals,40,Allahabad,5
+D002,Food Corner,Rice,25,Allahabad,3
+D003,Hostel Mess,Bread,30,Allahabad,8
+D004,Green Restaurant,Meals,50,Allahabad,2
+D005,City Bakery,Bread,20,Allahabad,6

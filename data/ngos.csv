@@ -1,0 +1,7 @@
+
+ngo_id,ngo_name,food_type_needed,quantity_needed,location,urgency
+N001,Helping Hands,Meals,25,Allahabad,High
+N002,Hope Foundation,Rice,20,Allahabad,Medium
+N003,Child Care Shelter,Bread,15,Allahabad,High
+N004,Community Kitchen,Meals,40,Allahabad,Medium
+N005,City Shelter,Bread,25,Allahabad,Low
