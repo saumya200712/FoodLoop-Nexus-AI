@@ -23,3 +23,28 @@ with NGOs and shelters that require food.
 - FastAPI
 - React
 - SQLite
+
+
+## Data Analysis and Feature Engineering
+
+FoodLoop Nexus AI includes a data analysis
+pipeline built using Python and Pandas.
+
+### Features implemented
+- Dataset inspection and statistical analysis
+- Missing value and duplicate checks
+- Data visualization using Matplotlib
+- Food category standardization
+- Donation expiry priority categorization
+- NGO urgency scoring
+- Donation quantity categorization
+
+### Tools
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+
+### Processed Data
+Engineered datasets are saved inside:
+data/processed/
